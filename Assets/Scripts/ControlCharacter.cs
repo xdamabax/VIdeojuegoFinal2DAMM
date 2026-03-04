@@ -62,7 +62,7 @@ public class ControlCharacter : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.P))
         {
             Time.timeScale = 0f;
-            PantallaPerder.SetActive(false);
+            PantallaPerder.SetActive(true);
         }
     }
 
